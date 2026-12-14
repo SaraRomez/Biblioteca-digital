@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 async function loadBooks() { 
     try { 
-        const response = await fetch("../data/books.json"); 
+        const response = await fetch("./data/books.json"); 
         
         if (!response.ok) { 
             throw new Error("No se pudo cargar books.json"); 
