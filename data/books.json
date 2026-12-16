@@ -473,7 +473,7 @@
             "identifier": "urn:uuid:06f1ce13-89db-a283-2bc7-e36670564268",
             "cover": "assests/covers/path-fantasia-mari-carmen-fombuena-academia-minerva-epub.jpg",
             "sourcePath": "FANTASÍA/MARI CARMEN FOMBUENA/Academia Minerva.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
@@ -1187,7 +1187,7 @@
             "identifier": "ac2ba488-4fbf-472d-a092-1a0e49be25c8",
             "cover": "assests/covers/path-romantica-elle-kenedy-kiss-me-1-prohibido-enamorarse-epub.jpg",
             "sourcePath": "ROMÁNTICA/ELLE KENEDY/Kiss me/1- Prohibido enamorarse.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
@@ -1204,7 +1204,7 @@
             "identifier": "bae2c943-6fc9-4d60-9cdd-d185013b2937",
             "cover": "assests/covers/path-romantica-elle-kenedy-kiss-me-2-objetivo-tu-y-yo-epub.jpg",
             "sourcePath": "ROMÁNTICA/ELLE KENEDY/Kiss me/2- Objetivo tú y yo.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
@@ -1221,7 +1221,7 @@
             "identifier": "6db65558-8f5e-400a-8221-81b263d523e5",
             "cover": "assests/covers/path-romantica-elle-kenedy-kiss-me-3-inmune-a-ti-epub.jpg",
             "sourcePath": "ROMÁNTICA/ELLE KENEDY/Kiss me/3- Inmune a ti.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
@@ -1238,7 +1238,7 @@
             "identifier": "b04b9252-79e8-48eb-8c9f-398572b79e4f",
             "cover": "assests/covers/path-romantica-elle-kenedy-kiss-me-4-contigo-hasta-el-final-epub.jpg",
             "sourcePath": "ROMÁNTICA/ELLE KENEDY/Kiss me/4- Contigo hasta el final.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
@@ -1255,7 +1255,7 @@
             "identifier": "9788418509469",
             "cover": "assests/covers/path-romantica-elle-kenedy-kiss-me-5-el-legado-epub.jpg",
             "sourcePath": "ROMÁNTICA/ELLE KENEDY/Kiss me/5- El legado.epub",
-            "read": false,
+            "read": true,
             "favorite": false
         },
         {
