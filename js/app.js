@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
     loadBooks();
     setupNavigation();
     setupSearch();
+    setupExportButton();
 });
 
 /*
@@ -1175,6 +1176,80 @@ function toggleRead(bookId) {
     }
 
     refreshCurrentView();
+}
+
+/*
+    EXPORTAR FAVORITOS Y LIBROS LEÍDOS
+*/
+
+function exportBookStates() {
+
+    const states = {};
+
+    // Recopilamos los estados actuales de todos los libros.
+    books.forEach(book => {
+
+        states[book.id] = {
+            favorite: Boolean(book.favorite),
+            read: Boolean(book.read)
+        };
+
+    });
+
+    const exportData = {
+        exportedAt: new Date().toISOString(),
+        states: states
+    };
+
+    const blob = new Blob(
+        [JSON.stringify(exportData, null, 2)],
+        { type: "application/json" }
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "libraria-states.json";
+
+    document.body.appendChild(link);
+
+    link.click();
+
+    document.body.removeChild(link);
+
+    URL.revokeObjectURL(url);
+
+    alert("Estados exportados correctamente.");
+}
+
+/*
+    CONFIGURAR BOTÓN DE EXPORTACIÓN
+*/
+
+function setupExportButton() {
+
+    const button = document.getElementById(
+        "export-states-button"
+    );
+
+    if (!button) {
+        return;
+    }
+
+    button.addEventListener("click", event => {
+
+        event.preventDefault();
+
+        if (books.length === 0) {
+            alert("Todavía no se ha cargado el catálogo.");
+            return;
+        }
+
+        exportBookStates();
+
+    });
 }
 
 /*
