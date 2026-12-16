@@ -1952,8 +1952,8 @@
             "identifier": "urn:uuid:367e4492-5415-4264-a1ee-04e90251d734",
             "cover": "assests/covers/path-romantica-mercedes-ron-bali-1-30-sunsets-para-enamorarte-epub.jpg",
             "sourcePath": "ROMÁNTICA/MERCEDES RON/Bali/1- 30 sunsets para enamorarte.epub",
-            "read": false,
-            "favorite": false
+            "read": true,
+            "favorite": true
         },
         {
             "id": "path-romantica-mercedes-ron-bali-2-10-000-millas-para-encontrarte-epub",
@@ -1969,8 +1969,8 @@
             "identifier": "urn:uuid:27feecf7-757a-4a30-a449-3a70b7dd4a9a",
             "cover": "assests/covers/path-romantica-mercedes-ron-bali-2-10-000-millas-para-encontrarte-epub.jpg",
             "sourcePath": "ROMÁNTICA/MERCEDES RON/Bali/2- 10.000 millas para encontrarte.epub",
-            "read": false,
-            "favorite": false
+            "read": true,
+            "favorite": true
         },
         {
             "id": "path-romantica-mercedes-ron-dimelo-1-dimelo-bajito-epub",
