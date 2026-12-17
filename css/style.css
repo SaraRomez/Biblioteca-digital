@@ -1284,6 +1284,30 @@ a {
         box-shadow: 12px 0 35px rgba(0, 0, 0, 0.45);
     }
 
+    /* Recuperar el diseño completo del menú en móvil */
+
+    .logo {
+        justify-content: flex-start;
+        padding: 0 10px;
+    }
+
+    .logo-text,
+    .nav-title,
+    .nav-item span {
+        display: inline;
+    }
+
+    .nav-item {
+        justify-content: flex-start;
+        padding: 12px;
+    }
+
+    .nav-item i {
+        width: 18px;
+        flex-shrink: 0;
+        text-align: center;
+    }
+
     body.mobile-menu-open .sidebar {
         display: flex;
     } 
@@ -1295,7 +1319,7 @@ a {
     } 
 
     /* TOPBAR MÓVIL*/
-    
+
     .topbar { 
         min-height: 76px; 
         gap: 10px; 
