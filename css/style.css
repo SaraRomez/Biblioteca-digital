@@ -1271,9 +1271,21 @@ a {
     DISEÑO MOVIL
 */
 
+.mobile-menu-button {
+    display: none;
+}
+
 @media (max-width: 650px) { 
-    .sidebar { 
-        display: none; 
+    .sidebar {
+        display: none;
+        width: min(290px, 85vw);
+        z-index: 30;
+        padding: 25px 18px;
+        box-shadow: 12px 0 35px rgba(0, 0, 0, 0.45);
+    }
+
+    body.mobile-menu-open .sidebar {
+        display: flex;
     } 
  
     .main-content { 
@@ -1281,32 +1293,43 @@ a {
         margin-left: 0; 
         padding: 0 18px 80px; 
     } 
-    /* 
-    TOPBAR MÓVIL
-    */
+
+    /* TOPBAR MÓVIL*/
+    
     .topbar { 
         min-height: 76px; 
         gap: 10px; 
     } 
     
-    .mobile-logo { 
-        display: flex; 
-        align-items: center; 
-        gap: 8px; 
-        flex-shrink: 0; 
-        font-family: Arial, "Playfair Display", serif; 
-        font-size: 16px; 
-        white-space: nowrap; 
-    } 
+    .mobile-menu-button {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        color: var(--accent);
+        font-size: 25px;
+        border-radius: 10px;
+        transition: background var(--transition);
+    }
+
+    .mobile-menu-button:hover {
+        background: rgba(201, 166, 107, 0.10);
+    }
+
+    .mobile-menu-button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+    }
     
-    .mobile-logo i { 
-        color: var(--accent); 
-    } 
-    
-    .search-box { 
-        width: auto; 
-        flex: 1; 
-    } 
+    .search-box {
+        width: auto;
+        flex: 1;
+        max-width: 380px;
+        margin-left: clamp(12px, 4vw, 28px);
+    }
     
     .search-shortcut { 
         display: none; 
@@ -1412,6 +1435,14 @@ a {
         flex-direction: column; 
         gap: 5px; 
     } 
+
+    body.mobile-menu-open::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
+        z-index: 19;
+    }
 }
 
 /*

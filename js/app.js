@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setupNavigation();
     setupSearch();
     setupExportButton();
+    setupMobileMenu();
 });
 
 /*
@@ -1560,6 +1561,67 @@ function setText( elementId, value ) {
     if (element) { 
         element.textContent = value; 
     } 
+}
+
+/*
+    MENÚ VERSION MÓVIL
+*/
+
+function setupMobileMenu() {
+
+    const button = document.getElementById("mobile-menu-button");
+    const icon = document.getElementById("mobile-menu-icon");
+
+    if (!button || !icon) return;
+
+    function closeMenu() {
+        document.body.classList.remove("mobile-menu-open");
+        button.setAttribute("aria-expanded", "false");
+        button.setAttribute("aria-label", "Abrir menú");
+
+        icon.classList.remove("fa-book-open");
+        icon.classList.add("fa-book");
+    }
+
+    function toggleMenu() {
+        const isOpen = document.body.classList.toggle("mobile-menu-open");
+
+        button.setAttribute("aria-expanded", String(isOpen));
+        button.setAttribute(
+            "aria-label",
+            isOpen ? "Cerrar menú" : "Abrir menú"
+        );
+
+        icon.classList.toggle("fa-book", !isOpen);
+        icon.classList.toggle("fa-book-open", isOpen);
+    }
+
+    button.addEventListener("click", toggleMenu);
+
+    // Cerrar al pulsar una opción del menú.
+    document.querySelectorAll(".main-nav .nav-item").forEach(item => {
+        item.addEventListener("click", closeMenu);
+    });
+
+    // Cerrar al pulsar fuera del menú.
+    document.addEventListener("click", event => {
+        const sidebar = document.querySelector(".sidebar");
+
+        if (
+            document.body.classList.contains("mobile-menu-open") &&
+            !sidebar.contains(event.target) &&
+            !button.contains(event.target)
+        ) {
+            closeMenu();
+        }
+    });
+
+    // Cerrar con la tecla Escape.
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+    });
 }
 
 /*
